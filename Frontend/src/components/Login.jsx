@@ -269,9 +269,13 @@ const LoginPage = () => {
             </form>
 
             {/* Demo Credentials Hint */}
-            <div className="mt-[1vw] p-[0.8vw] bg-blue-50 rounded-lg border border-blue-200">
+             <div className="mt-[1vw] p-[0.8vw] bg-blue-50 rounded-lg border border-blue-200">
               <p className="text-[0.75vw] text-blue-700 font-semibold mb-[0.3vw]">
                 Demo Credentials:
+              </p>
+              <p className="text-[0.7vw] text-blue-600">
+                Admin User ID: <span className="font-mono"> Fisto</span> &nbsp;|&nbsp;
+                Password: <span className="font-mono">1234</span>
               </p>
               <p className="text-[0.7vw] text-blue-600">
                 User IDs: <span className="font-mono">Fisto1</span> –{" "}
